@@ -1,0 +1,4 @@
+important_note=важно отметить
+worth_noting=стоит отметить
+need_to_note=нужно отметить
+sum_up=подвести итог
